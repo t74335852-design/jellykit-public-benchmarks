@@ -23,15 +23,18 @@ Canonical CSV dataset: [`data/browser-benchmarks-2026.csv`](./data/browser-bench
 
 *Measured on `2026-12-24` (5 iterations per workload across Headless Chromium 148 and local V8; 0 external upload requests verified).*
 
-## Official Remote MCP Server (`net.jellykit/jellykit-mcp` v1.1.0)
+## Official Remote MCP Server (`net.jellykit/jellykit-mcp` v1.2.0 · 10 Read-Only Tools)
 
-Connect stateless developer & data utilities (JSON format/validate/query, Unix/ISO/IANA timezone conversion, UTM/canonical URL builder, Base64/URL/SHA-256/slugify) directly in Claude Desktop, Cursor, or any Streamable HTTP MCP client:
+Connect 10 stateless deterministic developer & DevSecOps utilities directly in Claude, Cursor, VS Code, or any Streamable HTTP MCP client (`2025-11-25` & `2025-03-26`, no auth required, 0 file uploads):
 
+- **1-Click Install**: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Jellykit&connectorUrl=https%3A%2F%2Fmcp.jellykit.net%2Fmcp) · [1-Click Cursor & VS Code links on Jellykit.net](https://jellykit.net/developer/#jk-dev-mcp-connect)
+- **Claude Code CLI**: `claude mcp add --transport http jellykit https://mcp.jellykit.net/mcp`
 - **Endpoint**: `https://mcp.jellykit.net/mcp`
 - **MCP Discovery**: `https://mcp.jellykit.net/.well-known/mcp.json`
 - **A2A Agent Card**: `https://mcp.jellykit.net/.well-known/agent-card.json`
 - **Official MCP Registry**: [`net.jellykit/jellykit-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/net.jellykit%2Fjellykit-mcp/versions/latest)
-- **Ready-to-paste client configs**: see [`mcp/`](./mcp/)
+- **Glama Connector (Grade A)**: [`net.jellykit/jellykit-mcp`](https://glama.ai/mcp/connectors/net.jellykit/jellykit-mcp)
+- **Ready-to-paste client configs & tool list**: see [`mcp/`](./mcp/)
 
 ## Verify Zero-Upload Processing Yourself
 
