@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jellykit": {
+      "type": "streamable-http",
+      "url": "https://mcp.jellykit.net/mcp"
+    }
+  }
+}

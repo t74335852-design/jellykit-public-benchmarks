@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jellykit": {
+      "url": "https://mcp.jellykit.net/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
